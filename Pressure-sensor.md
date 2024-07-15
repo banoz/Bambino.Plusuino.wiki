@@ -1,3 +1,5 @@
+Pressure sensor PWM output is connected to the flowmeter input.
+
 Pressure sensor BOM:
 
 * 1/4G thread pressure transducer
