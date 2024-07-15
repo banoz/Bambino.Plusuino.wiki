@@ -8,3 +8,10 @@ Pressure sensor BOM:
 * Tube Ptfe Di2-de4 L=150 2Bushes (DeLonghi 5513213501)
 * Spring (DeLonghi 6132101300)
 * O-ring D=3 (DeLonghi 5313217701)
+
+Pics:
+
+![Connection with reducing adapter](https://github.com/banoz/banoz.github.io/blob/main/repository/img/Bambino.Plusuino/wiki/Pressure-sensor/p1.png)
+![Transducer mounted with the straight connector](https://github.com/banoz/banoz.github.io/blob/main/repository/img/Bambino.Plusuino/wiki/Pressure-sensor/p3.png)
+![PTFE tube inserted in connection](https://github.com/banoz/banoz.github.io/blob/main/repository/img/Bambino.Plusuino/wiki/Pressure-sensor/p4.png)
+![PTFE tube inserted in heater](https://github.com/banoz/banoz.github.io/blob/main/repository/img/Bambino.Plusuino/wiki/Pressure-sensor/p5.png)
