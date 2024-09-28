@@ -1,6 +1,6 @@
 Pressure sensor PWM output is connected to the flowmeter input.
 
-_With 500Hz PWM freq the timer divider needs to be 16, so 8 MHz timer clock divided by 16 brings 62,5 KHz timer firing which results in 125 samples per PWM period, 4/5 of which is 100 so the resolution is 12 bar / 100 = 0.12 bar, which is more than enough._
+_With 122.55 Hz PWM freq the timer divider needs to be 512, so 8 MHz timer clock divided by 512 brings 15,625 Hz timer firing which results in 127.5 samples per PWM period, 4/5 of which is 102 so the resolution is 12 bar / 102 = 0.12 bar, which is more than enough._
 
 Pressure sensor BOM:
 
